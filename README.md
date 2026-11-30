@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0118-pascals-triangle) |
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0054-spiral-matrix) |
 | [0064-minimum-path-sum](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0073-set-matrix-zeroes) |
+| [0079-word-search](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0079-word-search) |
 | [0240-search-a-2d-matrix-ii](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0240-search-a-2d-matrix-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1672-richest-customer-wealth](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/1672-richest-customer-wealth) |
@@ -284,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0049-group-anagrams) |
+| [0079-word-search](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0079-word-search) |
 | [0139-word-break](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0139-word-break) |
 | [0257-binary-tree-paths](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0257-binary-tree-paths) |
 | [0318-maximum-product-of-word-lengths](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0318-maximum-product-of-word-lengths) |
@@ -492,6 +495,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0100-same-tree) |
@@ -768,6 +772,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0079-word-search) |
 | [0257-binary-tree-paths](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0257-binary-tree-paths) |
 ## Recursion
 |  |
