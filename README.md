@@ -219,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0060-permutation-sequence](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0060-permutation-sequence) |
 | [0264-ugly-number-ii](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0264-ugly-number-ii) |
 | [0441-arranging-coins](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -777,6 +778,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0060-permutation-sequence](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0060-permutation-sequence) |
 | [0206-reverse-linked-list](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0206-reverse-linked-list) |
 ## Treap
 |  |
