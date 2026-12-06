@@ -222,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0029-divide-two-integers) |
 | [0060-permutation-sequence](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0060-permutation-sequence) |
 | [0264-ugly-number-ii](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0264-ugly-number-ii) |
 | [0441-arranging-coins](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0441-arranging-coins) |
@@ -565,6 +566,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0029-divide-two-integers) |
 | [0078-subsets](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0136-single-number) |
 | [0222-count-complete-tree-nodes](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0222-count-complete-tree-nodes) |
