@@ -3,8 +3,7 @@ class Solution {
         long min = Long.MAX_VALUE;
         int n = nums.length;
         int a = 0;
-
-        long total = 0;
+       long total = 0;
 
         for(int i = 0; i < n; i++) {
             total += nums[i];
