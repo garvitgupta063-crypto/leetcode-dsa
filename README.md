@@ -292,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0049-group-anagrams) |
+| [0065-valid-number](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0065-valid-number) |
 | [0079-word-search](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0079-word-search) |
 | [0139-word-break](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0139-word-break) |
 | [0257-binary-tree-paths](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0257-binary-tree-paths) |
