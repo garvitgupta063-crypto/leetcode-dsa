@@ -13,7 +13,7 @@ class Solution {
             nums[j] = a2;
 
             map.remove(a1);
-            map.put(a2,j);
+            map.put(nums[j],j);
         }
         return nums;
     }
