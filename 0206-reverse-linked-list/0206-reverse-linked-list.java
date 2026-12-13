@@ -13,10 +13,10 @@ class Solution {
         ListNode temp = head;
         ListNode prev = null;
         while(temp!=null){
-            ListNode f = temp.next;
+            ListNode curr = temp.next;
             temp.next = prev;
             prev = temp;
-            temp = f;
+            temp = curr;
         }
         return prev;
     }
