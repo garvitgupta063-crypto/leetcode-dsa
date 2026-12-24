@@ -237,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0029-divide-two-integers) |
 | [0060-permutation-sequence](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0060-permutation-sequence) |
 | [0264-ugly-number-ii](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0264-ugly-number-ii) |
+| [0319-bulb-switcher](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0319-bulb-switcher) |
 | [0441-arranging-coins](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0633-sum-of-square-numbers](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0633-sum-of-square-numbers) |
@@ -829,4 +830,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0315-count-of-smaller-numbers-after-self) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/garvitgupta063-crypto/leetcode-dsa/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
